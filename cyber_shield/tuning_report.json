@@ -1,0 +1,390 @@
+{
+  "held_out_families": [
+    "buffer_overflow",
+    "land",
+    "loadmodule",
+    "perl",
+    "phf",
+    "spy",
+    "warezmaster"
+  ],
+  "warm_events": 24000,
+  "validation_events": 16000,
+  "best": {
+    "gates": {
+      "brick_gain": 0.8,
+      "circuit_gain": 0.4,
+      "pos_weight": 2.0,
+      "novelty_gain": 0.0
+    },
+    "objective": 0.0530342423974669,
+    "held_recall": 0.6,
+    "all_recall": 0.8978672671877069,
+    "fpr": 0.010412968879422554,
+    "delay": 5436.666666666667,
+    "held_families_seen": 3,
+    "threshold": 0.9194059813296102
+  },
+  "trials": [
+    {
+      "gates": {
+        "brick_gain": 0.4,
+        "circuit_gain": 0.15,
+        "pos_weight": 2.0,
+        "novelty_gain": 0.0
+      },
+      "objective": 0.052396612795926556,
+      "held_recall": 0.6,
+      "all_recall": 0.8949529739038283,
+      "fpr": 0.010294639687610933,
+      "delay": 5436.666666666667,
+      "held_families_seen": 3,
+      "threshold": 0.9209762229540095
+    },
+    {
+      "gates": {
+        "brick_gain": 0.4,
+        "circuit_gain": 0.15,
+        "pos_weight": 2.0,
+        "novelty_gain": 0.3
+      },
+      "objective": 0.05235865622711333,
+      "held_recall": 0.6,
+      "all_recall": 0.895615313286528,
+      "fpr": 0.010412968879422554,
+      "delay": 5436.666666666667,
+      "held_families_seen": 3,
+      "threshold": 0.9204550622683955
+    },
+    {
+      "gates": {
+        "brick_gain": 0.4,
+        "circuit_gain": 0.15,
+        "pos_weight": 2.0,
+        "novelty_gain": 0.6
+      },
+      "objective": 0.053030674809169676,
+      "held_recall": 0.6,
+      "all_recall": 0.8962776526692278,
+      "fpr": 0.010176310495799314,
+      "delay": 5436.666666666667,
+      "held_families_seen": 3,
+      "threshold": 0.9200833779230423
+    },
+    {
+      "gates": {
+        "brick_gain": 0.4,
+        "circuit_gain": 0.15,
+        "pos_weight": 3.0,
+        "novelty_gain": 0.0
+      },
+      "objective": 0.0503680704907169,
+      "held_recall": 0.6,
+      "all_recall": 0.8874023049410518,
+      "fpr": 0.010176310495799314,
+      "delay": 5436.666666666667,
+      "held_families_seen": 3,
+      "threshold": 0.9476397045751951
+    },
+    {
+      "gates": {
+        "brick_gain": 0.4,
+        "circuit_gain": 0.15,
+        "pos_weight": 3.0,
+        "novelty_gain": 0.3
+      },
+      "objective": 0.05068095111935356,
+      "held_recall": 0.6,
+      "all_recall": 0.8872698370645119,
+      "fpr": 0.009702993728552834,
+      "delay": 5436.666666666667,
+      "held_families_seen": 3,
+      "threshold": 0.9477813191025505
+    },
+    {
+      "gates": {
+        "brick_gain": 0.4,
+        "circuit_gain": 0.15,
+        "pos_weight": 3.0,
+        "novelty_gain": 0.6
+      },
+      "objective": 0.050760431845277565,
+      "held_recall": 0.6,
+      "all_recall": 0.8875347728175917,
+      "fpr": 0.009702993728552834,
+      "delay": 5436.666666666667,
+      "held_families_seen": 3,
+      "threshold": 0.9477294002863451
+    },
+    {
+      "gates": {
+        "brick_gain": 0.4,
+        "circuit_gain": 0.4,
+        "pos_weight": 2.0,
+        "novelty_gain": 0.0
+      },
+      "objective": 0.05302889101502106,
+      "held_recall": 0.6,
+      "all_recall": 0.8954828454099881,
+      "fpr": 0.010057981303987693,
+      "delay": 5436.666666666667,
+      "held_families_seen": 3,
+      "threshold": 0.9205601658892694
+    },
+    {
+      "gates": {
+        "brick_gain": 0.4,
+        "circuit_gain": 0.4,
+        "pos_weight": 2.0,
+        "novelty_gain": 0.3
+      },
+      "objective": 0.05295654546569162,
+      "held_recall": 0.6,
+      "all_recall": 0.8983971386938667,
+      "fpr": 0.010531298071234173,
+      "delay": 5436.666666666667,
+      "held_families_seen": 3,
+      "threshold": 0.9189444308347468
+    },
+    {
+      "gates": {
+        "brick_gain": 0.4,
+        "circuit_gain": 0.4,
+        "pos_weight": 2.0,
+        "novelty_gain": 0.6
+      },
+      "objective": 0.0527975840138436,
+      "held_recall": 0.6,
+      "all_recall": 0.8978672671877069,
+      "fpr": 0.010531298071234173,
+      "delay": 5436.666666666667,
+      "held_families_seen": 3,
+      "threshold": 0.9190621646183648
+    },
+    {
+      "gates": {
+        "brick_gain": 0.4,
+        "circuit_gain": 0.4,
+        "pos_weight": 3.0,
+        "novelty_gain": 0.0
+      },
+      "objective": 0.050366286696568174,
+      "held_recall": 0.6,
+      "all_recall": 0.8866074976818121,
+      "fpr": 0.010057981303987693,
+      "delay": 5436.666666666667,
+      "held_families_seen": 3,
+      "threshold": 0.947720533200649
+    },
+    {
+      "gates": {
+        "brick_gain": 0.4,
+        "circuit_gain": 0.4,
+        "pos_weight": 3.0,
+        "novelty_gain": 0.3
+      },
+      "objective": 0.050805214483298666,
+      "held_recall": 0.6,
+      "all_recall": 0.8888594515829912,
+      "fpr": 0.010176310495799314,
+      "delay": 5436.666666666667,
+      "held_families_seen": 3,
+      "threshold": 0.9469512102533257
+    },
+    {
+      "gates": {
+        "brick_gain": 0.4,
+        "circuit_gain": 0.4,
+        "pos_weight": 3.0,
+        "novelty_gain": 0.6
+      },
+      "objective": 0.050808782071596004,
+      "held_recall": 0.6,
+      "all_recall": 0.8904490661014703,
+      "fpr": 0.010412968879422554,
+      "delay": 5436.666666666667,
+      "held_families_seen": 3,
+      "threshold": 0.9461856642251855
+    },
+    {
+      "gates": {
+        "brick_gain": 0.8,
+        "circuit_gain": 0.15,
+        "pos_weight": 2.0,
+        "novelty_gain": 0.0
+      },
+      "objective": 0.05247609352185045,
+      "held_recall": 0.6,
+      "all_recall": 0.8952179096569082,
+      "fpr": 0.010294639687610933,
+      "delay": 5436.666666666667,
+      "held_families_seen": 3,
+      "threshold": 0.9207841073785334
+    },
+    {
+      "gates": {
+        "brick_gain": 0.8,
+        "circuit_gain": 0.15,
+        "pos_weight": 2.0,
+        "novelty_gain": 0.3
+      },
+      "objective": 0.05247787731599918,
+      "held_recall": 0.6,
+      "all_recall": 0.8960127169161478,
+      "fpr": 0.010412968879422554,
+      "delay": 5436.666666666667,
+      "held_families_seen": 3,
+      "threshold": 0.9201924750714748
+    },
+    {
+      "gates": {
+        "brick_gain": 0.8,
+        "circuit_gain": 0.15,
+        "pos_weight": 2.0,
+        "novelty_gain": 0.6
+      },
+      "objective": 0.05299450203450495,
+      "held_recall": 0.6,
+      "all_recall": 0.8977347993111671,
+      "fpr": 0.010412968879422554,
+      "delay": 5436.666666666667,
+      "held_families_seen": 3,
+      "threshold": 0.9193296044207531
+    },
+    {
+      "gates": {
+        "brick_gain": 0.8,
+        "circuit_gain": 0.15,
+        "pos_weight": 3.0,
+        "novelty_gain": 0.0
+      },
+      "objective": 0.05056498851137814,
+      "held_recall": 0.6,
+      "all_recall": 0.8872698370645119,
+      "fpr": 0.010057981303987693,
+      "delay": 5436.666666666667,
+      "held_families_seen": 3,
+      "threshold": 0.9476515587876864
+    },
+    {
+      "gates": {
+        "brick_gain": 0.8,
+        "circuit_gain": 0.15,
+        "pos_weight": 3.0,
+        "novelty_gain": 0.3
+      },
+      "objective": 0.05087965293416341,
+      "held_recall": 0.6,
+      "all_recall": 0.8879321764472116,
+      "fpr": 0.009821322920364453,
+      "delay": 5436.666666666667,
+      "held_families_seen": 3,
+      "threshold": 0.9474771258743804
+    },
+    {
+      "gates": {
+        "brick_gain": 0.8,
+        "circuit_gain": 0.15,
+        "pos_weight": 3.0,
+        "novelty_gain": 0.6
+      },
+      "objective": 0.05103861438601143,
+      "held_recall": 0.6,
+      "all_recall": 0.8884620479533714,
+      "fpr": 0.009702993728552834,
+      "delay": 5436.666666666667,
+      "held_families_seen": 3,
+      "threshold": 0.9471024503403609
+    },
+    {
+      "gates": {
+        "brick_gain": 0.8,
+        "circuit_gain": 0.4,
+        "pos_weight": 2.0,
+        "novelty_gain": 0.0
+      },
+      "objective": 0.0530342423974669,
+      "held_recall": 0.6,
+      "all_recall": 0.8978672671877069,
+      "fpr": 0.010412968879422554,
+      "delay": 5436.666666666667,
+      "held_families_seen": 3,
+      "threshold": 0.9194059813296102
+    },
+    {
+      "gates": {
+        "brick_gain": 0.8,
+        "circuit_gain": 0.4,
+        "pos_weight": 2.0,
+        "novelty_gain": 0.3
+      },
+      "objective": 0.05232426724659722,
+      "held_recall": 0.6,
+      "all_recall": 0.8978672671877069,
+      "fpr": 0.010767956454857413,
+      "delay": 5436.666666666667,
+      "held_families_seen": 3,
+      "threshold": 0.9190544809013834
+    },
+    {
+      "gates": {
+        "brick_gain": 0.8,
+        "circuit_gain": 0.4,
+        "pos_weight": 2.0,
+        "novelty_gain": 0.6
+      },
+      "objective": 0.05271988708206843,
+      "held_recall": 0.6,
+      "all_recall": 0.8983971386938667,
+      "fpr": 0.010649627263045794,
+      "delay": 5436.666666666667,
+      "held_families_seen": 3,
+      "threshold": 0.9187639828618839
+    },
+    {
+      "gates": {
+        "brick_gain": 0.8,
+        "circuit_gain": 0.4,
+        "pos_weight": 3.0,
+        "novelty_gain": 0.0
+      },
+      "objective": 0.050527031942564804,
+      "held_recall": 0.6,
+      "all_recall": 0.8879321764472116,
+      "fpr": 0.010176310495799314,
+      "delay": 5436.666666666667,
+      "held_families_seen": 3,
+      "threshold": 0.9471429393832747
+    },
+    {
+      "gates": {
+        "brick_gain": 0.8,
+        "circuit_gain": 0.4,
+        "pos_weight": 3.0,
+        "novelty_gain": 0.3
+      },
+      "objective": 0.05076725791448533,
+      "held_recall": 0.6,
+      "all_recall": 0.8895217909656908,
+      "fpr": 0.010294639687610933,
+      "delay": 5436.666666666667,
+      "held_families_seen": 3,
+      "threshold": 0.9464863304339628
+    },
+    {
+      "gates": {
+        "brick_gain": 0.8,
+        "circuit_gain": 0.4,
+        "pos_weight": 3.0,
+        "novelty_gain": 0.6
+      },
+      "objective": 0.05077082550278267,
+      "held_recall": 0.6,
+      "all_recall": 0.8911114054841701,
+      "fpr": 0.010531298071234173,
+      "delay": 5436.666666666667,
+      "held_families_seen": 3,
+      "threshold": 0.9457671952653555
+    }
+  ]
+}

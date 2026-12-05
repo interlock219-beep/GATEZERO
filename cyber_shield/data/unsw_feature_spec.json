@@ -1,0 +1,140 @@
+{
+  "version": 1,
+  "source": "UNSW-NB15 published train partition only",
+  "numeric": [
+    "duration",
+    "src_bytes",
+    "dst_bytes",
+    "hot",
+    "num_compromised",
+    "count",
+    "srv_count",
+    "serror_rate",
+    "srv_serror_rate",
+    "rerror_rate",
+    "same_srv_rate",
+    "dst_host_count",
+    "dst_host_srv_count",
+    "dst_host_serror_rate",
+    "svc_burst",
+    "udp_no_reply",
+    "size_burst"
+  ],
+  "scale": {
+    "duration": {
+      "mean": 1.3593886921261156,
+      "std": 6.480230377635715,
+      "log": true
+    },
+    "src_bytes": {
+      "mean": 8844.843835725815,
+      "std": 174765.14594944034,
+      "log": true
+    },
+    "dst_bytes": {
+      "mean": 14928.918564397374,
+      "std": 143653.80807488185,
+      "log": true
+    },
+    "hot": {
+      "mean": 0.10174460052126998,
+      "std": 0.3023121512378177,
+      "log": false
+    },
+    "num_compromised": {
+      "mean": 0.015752162928236977,
+      "std": 0.12451518899844811,
+      "log": false
+    },
+    "count": {
+      "mean": 8.729880632595913,
+      "std": 10.956154333404076,
+      "log": true
+    },
+    "srv_count": {
+      "mean": 9.100757951648502,
+      "std": 10.756921316542604,
+      "log": true
+    },
+    "serror_rate": {
+      "mean": 0.09980581153032911,
+      "std": 0.12615046034085395,
+      "log": false
+    },
+    "srv_serror_rate": {
+      "mean": 0.10834796476131266,
+      "std": 0.13975479444709543,
+      "log": false
+    },
+    "rerror_rate": {
+      "mean": 0.25715237344850633,
+      "std": 0.26524207928752436,
+      "log": false
+    },
+    "same_srv_rate": {
+      "mean": 0.7987992698890688,
+      "std": 0.22188919626338457,
+      "log": false
+    },
+    "dst_host_count": {
+      "mean": 6.193936386811983,
+      "std": 8.05245342172479,
+      "log": true
+    },
+    "dst_host_srv_count": {
+      "mean": 5.383538362390998,
+      "std": 8.04708125043792,
+      "log": true
+    },
+    "dst_host_serror_rate": {
+      "mean": 0.8327000061953018,
+      "std": 0.21063389317957665,
+      "log": false
+    },
+    "svc_burst": {
+      "mean": 6.955789005423717,
+      "std": 8.321468998674673,
+      "log": false
+    },
+    "udp_no_reply": {
+      "mean": 0.2961828665286499,
+      "std": 0.45657264055517155,
+      "log": false
+    },
+    "size_burst": {
+      "mean": 153.61951309365628,
+      "std": 207.27126343180723,
+      "log": false
+    }
+  },
+  "vocab": {
+    "protocol_type": [
+      "tcp",
+      "udp",
+      "icmp"
+    ],
+    "service": [
+      "dns",
+      "ftp-data",
+      "http",
+      "smtp",
+      "other"
+    ],
+    "flag": [
+      "sf",
+      "s0",
+      "rej",
+      "rstr",
+      "rsto",
+      "s1",
+      "oth"
+    ]
+  },
+  "priors": {
+    "svc_burst_hi": 0.999329299739067,
+    "udp_no_reply_hi": 0.9123758993017785,
+    "size_burst_hi": 0.999329299739067
+  },
+  "base_dim": 36,
+  "dim": 36
+}

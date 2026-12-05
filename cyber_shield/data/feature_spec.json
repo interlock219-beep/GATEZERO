@@ -1,0 +1,141 @@
+{
+  "version": 1,
+  "source": "NSL-KDD train split only",
+  "numeric": [
+    "duration",
+    "src_bytes",
+    "dst_bytes",
+    "hot",
+    "num_compromised",
+    "count",
+    "srv_count",
+    "serror_rate",
+    "srv_serror_rate",
+    "rerror_rate",
+    "same_srv_rate",
+    "dst_host_count",
+    "dst_host_srv_count",
+    "dst_host_serror_rate",
+    "svc_burst",
+    "udp_no_reply",
+    "size_burst"
+  ],
+  "scale": {
+    "duration": {
+      "mean": 3.2296687005687605,
+      "std": 2.982190604369834,
+      "log": true
+    },
+    "src_bytes": {
+      "mean": 3.0843995871760614,
+      "std": 3.548926985250099,
+      "log": true
+    },
+    "dst_bytes": {
+      "mean": 0.0001375586793519136,
+      "std": 0.009763720864274676,
+      "log": true
+    },
+    "hot": {
+      "mean": 0.022687401268525698,
+      "std": 0.25352998595201387,
+      "log": false
+    },
+    "num_compromised": {
+      "mean": 0.00011113492573805575,
+      "std": 0.014366026620154288,
+      "log": false
+    },
+    "count": {
+      "mean": 0.03842651743043193,
+      "std": 0.30052379608531554,
+      "log": true
+    },
+    "srv_count": {
+      "mean": 0.0007583082278613376,
+      "std": 0.025411788036903624,
+      "log": true
+    },
+    "serror_rate": {
+      "mean": 0.3957355941352515,
+      "std": 0.48901005300524314,
+      "log": false
+    },
+    "srv_serror_rate": {
+      "mean": 0.01020853674993849,
+      "std": 0.10052065826597069,
+      "log": false
+    },
+    "rerror_rate": {
+      "mean": 0.0013415573178379484,
+      "std": 0.036602843839798484,
+      "log": false
+    },
+    "same_srv_rate": {
+      "mean": 0.0006350567185031723,
+      "std": 0.025192428614941646,
+      "log": false
+    },
+    "dst_host_count": {
+      "mean": 0.009441842744329415,
+      "std": 0.1708776079416344,
+      "log": true
+    },
+    "dst_host_srv_count": {
+      "mean": 0.0030843161069938306,
+      "std": 0.07788807227638761,
+      "log": true
+    },
+    "dst_host_serror_rate": {
+      "mean": 0.00037309582212061604,
+      "std": 0.019312161511835877,
+      "log": false
+    },
+    "svc_burst": {
+      "mean": 1.1921205337651748,
+      "std": 0.5511229766893996,
+      "log": false
+    },
+    "udp_no_reply": {
+      "mean": 0.020162653902026373,
+      "std": 0.13373234726293715,
+      "log": false
+    },
+    "size_burst": {
+      "mean": 1.0288871424829136,
+      "std": 0.19004784271534272,
+      "log": false
+    }
+  },
+  "vocab": {
+    "protocol_type": [
+      "tcp",
+      "udp"
+    ],
+    "service": [
+      "http",
+      "private",
+      "domain_u",
+      "smtp",
+      "ftp_data",
+      "eco_i",
+      "other",
+      "ecr_i"
+    ],
+    "flag": [
+      "sf",
+      "s0",
+      "rej",
+      "rstr",
+      "rsto",
+      "s1"
+    ]
+  },
+  "priors": {
+    "svc_burst_hi": 0.999329299739067,
+    "udp_no_reply_hi": 0.999329299739067,
+    "size_burst_hi": -0.150839448877004
+  },
+  "base_dim": 33,
+  "dim": 36
+}

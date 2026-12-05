@@ -1,0 +1,393 @@
+{
+  "dataset": "UNSW-NB15",
+  "source_page": "https://research.unsw.edu.au/projects/unsw-nb15-dataset",
+  "expected_sha256": {
+    "train": "0ebd9eb06d53ae223fbe7948737985e851e00e9c20140508d653de4b1655fdd6",
+    "test": "7ec02e7e44d72bd265716b33fda0c7f2188b658e3a4ae1aa2c4b306134cd818c"
+  },
+  "source_urls": {
+    "train": "https://raw.githubusercontent.com/Tyler98ky/tensorFlow-MLP-UNSW-NB15/master/UNSW_NB15_training-set.csv",
+    "test": "https://raw.githubusercontent.com/Tyler98ky/tensorFlow-MLP-UNSW-NB15/master/UNSW_NB15_testing-set.csv"
+  },
+  "stream_order": "published partition row order",
+  "feature_audit": {
+    "numeric_columns": [
+      "duration",
+      "src_bytes",
+      "dst_bytes",
+      "hot",
+      "num_compromised",
+      "count",
+      "srv_count",
+      "serror_rate",
+      "srv_serror_rate",
+      "rerror_rate",
+      "same_srv_rate",
+      "dst_host_count",
+      "dst_host_srv_count",
+      "dst_host_serror_rate",
+      "svc_burst",
+      "udp_no_reply",
+      "size_burst"
+    ],
+    "categorical_columns": [
+      "protocol_type",
+      "service",
+      "flag"
+    ],
+    "encoded_dim": 36,
+    "label_target_columns_used": [],
+    "forbidden_columns_checked": [
+      "label",
+      "attack_cat",
+      "attack_family",
+      "id",
+      "seq",
+      "difficulty",
+      "target",
+      "class"
+    ],
+    "clean": true
+  },
+  "calibration": "train-normal only (1% review, 0.5% strict, 0.75% score + 0.1% surprise escalation, 5% ceiling)",
+  "routing": {
+    "nsl_kdd": {
+      "dataset": "NSL-KDD KDDTest+",
+      "thresholds": {
+        "strict": 0.9693255036329065,
+        "escalation_score": 0.9463897747587809,
+        "escalation_surprise": 0.23589844283839453,
+        "escalation_train_rate": 0.008493830093699419
+      },
+      "routing": {
+        "events": 22544,
+        "local_pass": 11791,
+        "local_auto_block": 9663,
+        "escalated": 1090,
+        "offline_events": 21454,
+        "escalation_rate": 0.04834989354151881,
+        "escalation_pct": 4.8349893541518805,
+        "offline_filter_rate": 0.9516501064584811,
+        "offline_filter_pct": 95.16501064584811,
+        "api_cost_saved_pct": 95.16501064584811,
+        "cloud_events_avoided": 21454,
+        "attacks": 12833,
+        "local_block_recall": 0.7380970934309982,
+        "routed_recall": 0.8097872672017455,
+        "escalated_attack_precision": 0.8440366972477065
+      },
+      "attack_recall_review": 0.8347229798176576
+    },
+    "unsw_nb15": {
+      "dataset": "UNSW-NB15 test partition",
+      "thresholds": {
+        "strict": 0.9755658135568838,
+        "escalation_score": 0.954424138728357,
+        "escalation_surprise": 0.6476057832703027,
+        "escalation_train_rate": 0.008321428571428572
+      },
+      "routing": {
+        "events": 82332,
+        "local_pass": 37026,
+        "local_auto_block": 45102,
+        "escalated": 204,
+        "offline_events": 82128,
+        "escalation_rate": 0.0024777729193995045,
+        "escalation_pct": 0.24777729193995043,
+        "offline_filter_rate": 0.9975222270806005,
+        "offline_filter_pct": 99.75222270806005,
+        "api_cost_saved_pct": 99.75222270806005,
+        "cloud_events_avoided": 82128,
+        "attacks": 45332,
+        "local_block_recall": 0.9929850877966999,
+        "routed_recall": 0.9958087002558899,
+        "escalated_attack_precision": 0.6274509803921569
+      }
+    }
+  },
+  "models": {
+    "hybrid": {
+      "model": "hybrid",
+      "label": "Hybrid Compositional I*",
+      "f1": 0.9972697448092125,
+      "recall@1%fpr": 0.9966028412600371,
+      "test_fpr": 0.003081081081081081,
+      "f1_review": 0.9970427259887006,
+      "recall_at_0.5": 0.9991396805788405,
+      "fpr_at_0.5": 0.005648648648648649,
+      "threshold_review": 0.9326084926754117,
+      "train_fpr_review": 0.01,
+      "threshold_strict": 0.9755658135568838,
+      "train_fpr_strict": 0.005,
+      "threshold_escalation": 0.954424138728357,
+      "threshold_escalation_surprise": 0.6476057832703027,
+      "train_rate_escalation": 0.008321428571428572,
+      "confusion_at_0.5": {
+        "tp": 45293,
+        "fp": 209,
+        "tn": 36791,
+        "fn": 39
+      },
+      "confusion_review": {
+        "tp": 45178,
+        "fp": 114,
+        "tn": 36886,
+        "fn": 154
+      },
+      "confusion_strict": {
+        "tp": 45014,
+        "fp": 88,
+        "tn": 36912,
+        "fn": 318
+      },
+      "recall_strict": 0.9929850877966999,
+      "test_fpr_strict": 0.0023783783783783785,
+      "events_per_sec": 5117.681436458503,
+      "elapsed_sec": 16.087753999978304,
+      "peak_ram_mb": 18.64578914642334,
+      "infer_flops": 210.50784628091142,
+      "total_flops": 422.62964582422387,
+      "n_test": 82332,
+      "n_train": 175341,
+      "routing": {
+        "events": 82332,
+        "local_pass": 37026,
+        "local_auto_block": 45102,
+        "escalated": 204,
+        "offline_events": 82128,
+        "escalation_rate": 0.0024777729193995045,
+        "escalation_pct": 0.24777729193995043,
+        "offline_filter_rate": 0.9975222270806005,
+        "offline_filter_pct": 99.75222270806005,
+        "api_cost_saved_pct": 99.75222270806005,
+        "cloud_events_avoided": 82128,
+        "attacks": 45332,
+        "local_block_recall": 0.9929850877966999,
+        "routed_recall": 0.9958087002558899,
+        "escalated_attack_precision": 0.6274509803921569
+      },
+      "family_stats": {
+        "normal": {
+          "n": 37000,
+          "attacks": 0,
+          "alerts": 114,
+          "recall": 0.0
+        },
+        "generic": {
+          "n": 18871,
+          "attacks": 18871,
+          "alerts": 18870,
+          "recall": 0.9999470086375921
+        },
+        "exploits": {
+          "n": 11132,
+          "attacks": 11132,
+          "alerts": 11102,
+          "recall": 0.9973050664750269
+        },
+        "fuzzers": {
+          "n": 6062,
+          "attacks": 6062,
+          "alerts": 5972,
+          "recall": 0.9851534147146156
+        },
+        "dos": {
+          "n": 4089,
+          "attacks": 4089,
+          "alerts": 4084,
+          "recall": 0.9987772071411103
+        },
+        "reconnaissance": {
+          "n": 3496,
+          "attacks": 3496,
+          "alerts": 3470,
+          "recall": 0.9925629290617849
+        },
+        "analysis": {
+          "n": 677,
+          "attacks": 677,
+          "alerts": 676,
+          "recall": 0.9985228951255539
+        },
+        "backdoor": {
+          "n": 583,
+          "attacks": 583,
+          "alerts": 582,
+          "recall": 0.9982847341337907
+        },
+        "shellcode": {
+          "n": 378,
+          "attacks": 378,
+          "alerts": 378,
+          "recall": 1.0
+        },
+        "worms": {
+          "n": 44,
+          "attacks": 44,
+          "alerts": 44,
+          "recall": 1.0
+        }
+      },
+      "blind_spots": [],
+      "weakest_families": [
+        {
+          "family": "fuzzers",
+          "attacks": 6062,
+          "recall": 0.9851534147146156
+        },
+        {
+          "family": "reconnaissance",
+          "attacks": 3496,
+          "recall": 0.9925629290617849
+        },
+        {
+          "family": "exploits",
+          "attacks": 11132,
+          "recall": 0.9973050664750269
+        },
+        {
+          "family": "backdoor",
+          "attacks": 583,
+          "recall": 0.9982847341337907
+        },
+        {
+          "family": "analysis",
+          "attacks": 677,
+          "recall": 0.9985228951255539
+        }
+      ]
+    },
+    "logistic": {
+      "model": "logistic",
+      "label": "OnlineLogistic",
+      "f1": 0.9991066800480849,
+      "recall@1%fpr": 0.998742610076767,
+      "test_fpr": 0.0009459459459459459,
+      "f1_review": 0.9989850179828337,
+      "recall_at_0.5": 0.9992058589958528,
+      "fpr_at_0.5": 0.0012162162162162162,
+      "threshold_review": 0.9946949380508456,
+      "train_fpr_review": 0.01,
+      "threshold_strict": 0.9995465524191502,
+      "train_fpr_strict": 0.005,
+      "threshold_escalation": 0.9999999999999066,
+      "threshold_escalation_surprise": 5e-324,
+      "train_rate_escalation": 0.0,
+      "confusion_at_0.5": {
+        "tp": 45296,
+        "fp": 45,
+        "tn": 36955,
+        "fn": 36
+      },
+      "confusion_review": {
+        "tp": 45275,
+        "fp": 35,
+        "tn": 36965,
+        "fn": 57
+      },
+      "confusion_strict": {
+        "tp": 45257,
+        "fp": 31,
+        "tn": 36969,
+        "fn": 75
+      },
+      "recall_strict": 0.9983455395746934,
+      "test_fpr_strict": 0.0008378378378378379,
+      "events_per_sec": 5771.219877266583,
+      "elapsed_sec": 14.265961400000378,
+      "peak_ram_mb": 16.94883632659912,
+      "infer_flops": 111.0,
+      "total_flops": 515.0,
+      "n_test": 82332,
+      "n_train": 175341
+    },
+    "gru": {
+      "model": "gru",
+      "label": "OnlineGRU",
+      "f1": 0.9559042711748925,
+      "recall@1%fpr": 0.8876290479131739,
+      "test_fpr": 0.03327027027027027,
+      "f1_review": 0.927132175896591,
+      "recall_at_0.5": 0.9903600105885467,
+      "fpr_at_0.5": 0.10013513513513514,
+      "threshold_review": 0.9814601923163714,
+      "train_fpr_review": 0.01,
+      "threshold_strict": 0.9867951494374069,
+      "train_fpr_strict": 0.005,
+      "threshold_escalation": 0.9938374848305002,
+      "threshold_escalation_surprise": 5e-324,
+      "train_rate_escalation": 0.0,
+      "confusion_at_0.5": {
+        "tp": 44895,
+        "fp": 3705,
+        "tn": 33295,
+        "fn": 437
+      },
+      "confusion_review": {
+        "tp": 40238,
+        "fp": 1231,
+        "tn": 35769,
+        "fn": 5094
+      },
+      "confusion_strict": {
+        "tp": 38393,
+        "fp": 1056,
+        "tn": 35944,
+        "fn": 6939
+      },
+      "recall_strict": 0.8469293214506309,
+      "test_fpr_strict": 0.02854054054054054,
+      "events_per_sec": 4990.282550290034,
+      "elapsed_sec": 16.498464600008447,
+      "peak_ram_mb": 16.958438873291016,
+      "infer_flops": 3494.0,
+      "total_flops": 10169.0,
+      "n_test": 82332,
+      "n_train": 175341
+    },
+    "mlp": {
+      "model": "mlp",
+      "label": "DenseMLP",
+      "f1": 0.9992723263506065,
+      "recall@1%fpr": 0.9995367510809141,
+      "test_fpr": 0.0009459459459459459,
+      "f1_review": 0.9993824301374092,
+      "recall_at_0.5": 0.9996691079149387,
+      "fpr_at_0.5": 0.0013783783783783783,
+      "threshold_review": 0.9002798245380315,
+      "train_fpr_review": 0.01,
+      "threshold_strict": 0.9685285580784782,
+      "train_fpr_strict": 0.005,
+      "threshold_escalation": 0.9999997365186477,
+      "threshold_escalation_surprise": 5e-324,
+      "train_rate_escalation": 0.0,
+      "confusion_at_0.5": {
+        "tp": 45317,
+        "fp": 51,
+        "tn": 36949,
+        "fn": 15
+      },
+      "confusion_review": {
+        "tp": 45311,
+        "fp": 35,
+        "tn": 36965,
+        "fn": 21
+      },
+      "confusion_strict": {
+        "tp": 45278,
+        "fp": 27,
+        "tn": 36973,
+        "fn": 54
+      },
+      "recall_strict": 0.9988087884937792,
+      "test_fpr_strict": 0.0007297297297297297,
+      "events_per_sec": 3140.8000976546105,
+      "elapsed_sec": 26.213702699984424,
+      "peak_ram_mb": 16.948622703552246,
+      "infer_flops": 1734.0,
+      "total_flops": 5776.0,
+      "n_test": 82332,
+      "n_train": 175341
+    }
+  }
+}

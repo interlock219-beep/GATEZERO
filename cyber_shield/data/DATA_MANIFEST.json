@@ -1,0 +1,181 @@
+{
+  "dataset": "NSL-KDD (KDDTrain+ / KDDTest+)",
+  "source_page": "https://www.unb.ca/cic/datasets/nsl.html",
+  "source_repo": "https://github.com/defcom17/NSL_KDD",
+  "stream_order": "published file order; NSL-KDD has no timestamps; never shuffled",
+  "no_synthetic_data": true,
+  "total_bytes": 48233597,
+  "files": {
+    "KDDTrain.txt": {
+      "url": "https://raw.githubusercontent.com/defcom17/NSL_KDD/master/KDDTrain%2B.txt",
+      "sha256": "1b86d2f957b33082081bba410fe129b475efebcc13c9014c3f447c8271aadf95",
+      "raw_bytes": 19109424,
+      "normalized": "nsl_kdd_train.csv",
+      "stats": {
+        "rows": 125973,
+        "families": {
+          "normal": 67343,
+          "neptune": 41214,
+          "satan": 3633,
+          "ipsweep": 3599,
+          "portsweep": 2931,
+          "smurf": 2646,
+          "nmap": 1493,
+          "back": 956,
+          "teardrop": 892,
+          "warezclient": 890,
+          "pod": 201,
+          "guess_passwd": 53,
+          "buffer_overflow": 30,
+          "warezmaster": 20,
+          "land": 18,
+          "imap": 11,
+          "rootkit": 10,
+          "loadmodule": 9,
+          "ftp_write": 8,
+          "multihop": 7,
+          "phf": 4,
+          "perl": 3,
+          "spy": 2
+        },
+        "labels": {
+          "normal": 67343,
+          "attack": 58630
+        }
+      }
+    },
+    "KDDTest.txt": {
+      "url": "https://raw.githubusercontent.com/defcom17/NSL_KDD/master/KDDTest%2B.txt",
+      "sha256": "fa46b0935342616aa83b7c2578db355b6a7aaabbc492248172c7a1e8b7ab8f84",
+      "raw_bytes": 3441513,
+      "normalized": "nsl_kdd_test.csv",
+      "stats": {
+        "rows": 22544,
+        "families": {
+          "normal": 9711,
+          "neptune": 4657,
+          "guess_passwd": 1231,
+          "mscan": 996,
+          "warezmaster": 944,
+          "apache2": 737,
+          "satan": 735,
+          "processtable": 685,
+          "smurf": 665,
+          "back": 359,
+          "snmpguess": 331,
+          "saint": 319,
+          "mailbomb": 293,
+          "snmpgetattack": 178,
+          "portsweep": 157,
+          "ipsweep": 141,
+          "httptunnel": 133,
+          "nmap": 73,
+          "pod": 41,
+          "buffer_overflow": 20,
+          "multihop": 18,
+          "named": 17,
+          "ps": 15,
+          "sendmail": 14,
+          "xterm": 13,
+          "rootkit": 13,
+          "teardrop": 12,
+          "xlock": 9,
+          "land": 7,
+          "xsnoop": 4,
+          "ftp_write": 3,
+          "loadmodule": 2,
+          "worm": 2,
+          "perl": 2,
+          "sqlattack": 2,
+          "udpstorm": 2,
+          "phf": 2,
+          "imap": 1
+        },
+        "labels": {
+          "attack": 12833,
+          "normal": 9711
+        }
+      }
+    }
+  },
+  "feature_spec": "feature_spec.json (fit on train split only)",
+  "unseen_test_families": [
+    "apache2",
+    "httptunnel",
+    "mailbomb",
+    "mscan",
+    "named",
+    "processtable",
+    "ps",
+    "saint",
+    "sendmail",
+    "snmpgetattack",
+    "snmpguess",
+    "sqlattack",
+    "udpstorm",
+    "worm",
+    "xlock",
+    "xsnoop",
+    "xterm"
+  ],
+  "modern": {
+    "dataset": "UNSW-NB15 published train/test partition",
+    "source_page": "https://research.unsw.edu.au/projects/unsw-nb15-dataset",
+    "stream_order": "published partition row order; these CSVs contain no timestamps, so no shuffle or re-sort is applied",
+    "no_synthetic_data": true,
+    "total_raw_bytes": 47416143,
+    "feature_spec": "unsw_feature_spec.json",
+    "files": {
+      "UNSW_NB15_training-set.csv": {
+        "url": "https://raw.githubusercontent.com/Tyler98ky/tensorFlow-MLP-UNSW-NB15/master/UNSW_NB15_training-set.csv",
+        "sha256": "0ebd9eb06d53ae223fbe7948737985e851e00e9c20140508d653de4b1655fdd6",
+        "raw_bytes": 32117676,
+        "normalized": "unsw_train.csv",
+        "stats": {
+          "rows": 175341,
+          "labels": {
+            "normal": 56000,
+            "attack": 119341
+          },
+          "families": {
+            "normal": 56000,
+            "backdoor": 1746,
+            "analysis": 2000,
+            "fuzzers": 18184,
+            "shellcode": 1133,
+            "reconnaissance": 10491,
+            "exploits": 33393,
+            "dos": 12264,
+            "worms": 130,
+            "generic": 40000
+          }
+        }
+      },
+      "UNSW_NB15_testing-set.csv": {
+        "url": "https://raw.githubusercontent.com/Tyler98ky/tensorFlow-MLP-UNSW-NB15/master/UNSW_NB15_testing-set.csv",
+        "sha256": "7ec02e7e44d72bd265716b33fda0c7f2188b658e3a4ae1aa2c4b306134cd818c",
+        "raw_bytes": 15298467,
+        "normalized": "unsw_test.csv",
+        "stats": {
+          "rows": 82332,
+          "labels": {
+            "normal": 37000,
+            "attack": 45332
+          },
+          "families": {
+            "normal": 37000,
+            "reconnaissance": 3496,
+            "backdoor": 583,
+            "dos": 4089,
+            "exploits": 11132,
+            "analysis": 677,
+            "fuzzers": 6062,
+            "worms": 44,
+            "shellcode": 378,
+            "generic": 18871
+          }
+        }
+      }
+    }
+  }
+}

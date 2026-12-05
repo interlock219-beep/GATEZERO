@@ -937,7 +937,7 @@ class TestKit(unittest.TestCase):
     def test_lite_pro_export_routes_are_absent(self):
         """Verify Pro export routes do not exist in the Lite server."""
         self.assertEqual(buyer_cli.UPGRADE_URL,
-                         "https://whop.com/gate-zero-d83f/")
+                         "https://whop.com/gate-zero-d83f/gate-zero-security-log-filter/")
         with tempfile.TemporaryDirectory(dir=HERE) as td:
             tmp = Path(td)
             source = tmp / "lite_lock.log"
@@ -996,7 +996,7 @@ class TestKit(unittest.TestCase):
                 self.assertEqual(summary_page.status, 200)
                 summary = json.loads(summary_body)
                 self.assertEqual(summary["upgrade_url"],
-                                 "https://whop.com/gate-zero-d83f/")
+                                 "https://whop.com/gate-zero-d83f/gate-zero-security-log-filter/")
                 conn = http.client.HTTPConnection("127.0.0.1", port, timeout=10)
                 try:
                     conn.request("GET", prefix + "/dashboard")
@@ -1005,7 +1005,7 @@ class TestKit(unittest.TestCase):
                 finally:
                     conn.close()
                 self.assertEqual(page.status, 200)
-                self.assertIn(b"https://whop.com/gate-zero-d83f/", body)
+                self.assertIn(b"https://whop.com/gate-zero-d83f/gate-zero-security-log-filter/", body)
                 self.assertIn(
                     b"Get GateZero Pro ($49) for Unlimited Scans", body)
                 for token in (b"alerts.csv", b"escalate.csv",

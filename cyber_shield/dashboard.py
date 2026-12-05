@@ -16,7 +16,7 @@ CSP_APP = ("default-src 'none'; script-src 'unsafe-inline'; "
            "style-src 'unsafe-inline'; img-src 'none'; connect-src 'none'; "
            "frame-src 'none'; object-src 'none'; font-src 'none'; "
            "base-uri 'none'; form-action 'self'")
-UPGRADE_URL = "https://whop.com/gate-zero-d83f/"
+UPGRADE_URL = "https://whop.com/gate-zero-d83f/gate-zero-security-log-filter/"
 
 HTML = r"""<!doctype html>
 <html lang="en"><head><meta charset="utf-8">
@@ -145,7 +145,7 @@ tr:last-child td{border-bottom:0}
 <header class="topbar glass">
  <div class="brand"><span class="mark">GZ</span><div class="brand-copy"><h1>GATEZERO / CYBER SHIELD</h1><p class="brand-sub">Compositional I* · one offline-first workspace</p></div></div>
  <div class="top-meta"><span class="file-badge" id="fileBadge">no active file</span><span class="pill">OFFLINE-FIRST (127.0.0.1)</span><span class="badge warn">LITE FREE EDITION</span></div>
- <nav class="quick" id="quickLinks" aria-label="Upgrade"><a class="upgrade-link" id="quickUpgrade" href="https://whop.com/gate-zero-d83f/" target="_blank" rel="noopener noreferrer">Get GateZero Pro ($49) for Unlimited Scans, Full Signatures &amp; Block Rules</a></nav>
+ <nav class="quick" id="quickLinks" aria-label="Upgrade"><a class="upgrade-link" id="quickUpgrade" href="https://whop.com/gate-zero-d83f/gate-zero-security-log-filter/" target="_blank" rel="noopener noreferrer">Get GateZero Pro ($49) for Unlimited Scans, Full Signatures &amp; Block Rules</a></nav>
 </header>
 <main class="shell">
  <p class="notice-banner" id="globalNotice" hidden></p>
@@ -198,7 +198,7 @@ tr:last-child td{border-bottom:0}
    <section class="glass card threat-card">
     <div class="card-head"><div><h2>Detected Threats &amp; Attack Prevention Actions</h2><p class="sub">Grouped from this file's LOCAL_AUTO_BLOCK and ESCALATE verdicts</p></div><span class="badge warn" id="threatCount">0 groups</span></div>
     <div class="table-scroll"><table id="threats"></table></div>
-    <div class="action-row"><a class="btn primary upgrade-cta" id="upgradeThreats" href="https://whop.com/gate-zero-d83f/" target="_blank" rel="noopener noreferrer">Get GateZero Pro ($49) for Unlimited Scans, Full Signatures &amp; Block Rules</a></div>
+    <div class="action-row"><a class="btn primary upgrade-cta" id="upgradeThreats" href="https://whop.com/gate-zero-d83f/gate-zero-security-log-filter/" target="_blank" rel="noopener noreferrer">Get GateZero Pro ($49) for Unlimited Scans, Full Signatures &amp; Block Rules</a></div>
     <p class="note">Lite keeps the visual dashboard summary and the top five threat previews in memory. Full signature packs and block rules are available in GateZero Pro.</p>
    </section>
    <details class="glass deep-card" id="deepPanel">
@@ -234,7 +234,7 @@ const activeName=(C&&C.filename)||D.filename||'';
 $('fileBadge').textContent=activeName?String(activeName).slice(0,42):'no active file';
 $('scanState').textContent=(D.savings&&Number(D.savings.events)>0)?'complete':'idle';
 function applyUpgradeLinks(){
- const url=String((D&&D.upgrade_url)||(C&&C.upgrade_url)||'https://whop.com/gate-zero-d83f/');
+ const url=String((D&&D.upgrade_url)||(C&&C.upgrade_url)||'https://whop.com/gate-zero-d83f/gate-zero-security-log-filter/');
  const label=String((D&&D.upgrade_label)||'Get GateZero Pro ($49) for Unlimited Scans, Full Signatures & Block Rules');
  [$('quickUpgrade'),$('upgradeThreats')].forEach(link=>{
   if(!link)return;

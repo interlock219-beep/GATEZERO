@@ -1,6 +1,6 @@
 # GateZero Lite (Free Edition) — Cyber Shield Hybrid Compositional I*
 
-**GateZero Lite (Free Edition):** scans the first 5,000 lines of any .log / .jsonl / .csv file. CSV exports and block-rule generation are not included. Upgrade to GateZero Pro ($49) for unlimited scans, full signatures, and block rules: https://whop.com/gate-zero-d83f/
+**GateZero Lite (Free Edition):** scans the first 5,000 lines of any .log / .jsonl / .csv file. CSV exports and block-rule generation are not included. Upgrade to GateZero Pro ($49) for unlimited scans, full signatures, and block rules: https://whop.com/gate-zero-d83f/gate-zero-security-log-filter/
 
 **Lite limits at a glance:** the app keeps the visual proof (Active Signature Graph, Anomaly Timeline, Offline Filter %, and top-five Threat Summary rows) plus the run summary. The Pro CSV exports, firewall/CDN rule synthesis, and full signature pack are physically absent from this edition. The UI shows the upgrade link: **Get GateZero Pro ($49) for Unlimited Scans, Full Signatures & Block Rules**.
 Real-time cyber-intrusion / anomaly detector built from the compositional I*

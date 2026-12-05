@@ -33,7 +33,7 @@ MAX_UPLOAD_BYTES = features.MAX_CSV_BYTES
 MAX_MULTIPART_BYTES = MAX_UPLOAD_BYTES + 2 * 1024 * 1024
 MB = 1024.0 * 1024.0
 ALLOWED_SUFFIXES = {".log", ".jsonl", ".csv"}
-UPGRADE_URL = "https://whop.com/gate-zero-d83f/"
+UPGRADE_URL = "https://whop.com/gate-zero-d83f/gate-zero-security-log-filter/"
 RUN_ID_CHARS = frozenset(
     "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789_-")
 CSP_FORM = dashboard.CSP_APP

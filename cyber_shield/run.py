@@ -27,7 +27,7 @@ LIBRARY = HERE / "pretrained_signatures.json"
 REPORT = HERE / "release_report.json"
 MB = 1024.0 * 1024.0
 MAX_THREAT_PREVIEWS = 5
-UPGRADE_URL = "https://whop.com/gate-zero-d83f/"
+UPGRADE_URL = "https://whop.com/gate-zero-d83f/gate-zero-security-log-filter/"
 UPGRADE_LABEL = ("Get GateZero Pro ($49) for Unlimited Scans, "
                  "Full Signatures & Block Rules")
 LITE_NOTICE = ("Lite Edition: scanned {scanned:,} of {total:,} lines \u2014 "

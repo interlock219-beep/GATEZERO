@@ -35,7 +35,7 @@ logic itself is covered by the mock-based symlink test.
   CSV route, or block-rule generator.
 - The dashboard links to:
   **Get GateZero Pro ($49) for Unlimited Scans, Full Signatures & Block Rules**.
-- The upgrade link is a standard `<a href="https://whop.com/gate-zero-d83f/">`
+- The upgrade link is a standard `<a href="https://whop.com/gate-zero-d83f/gate-zero-security-log-filter/">`
   with no scripted fetch.
 - The server-side routes for `alerts.csv`, `escalate.csv`, and
   `block_rules.txt` do not exist and return `404`.
@@ -57,4 +57,4 @@ verified release; the Lite signature library is intentionally a starter subset.
 
 **GO for free research/educational distribution** with the documented Lite
 limits. Upgrade to GateZero Pro ($49) for unlimited scans, full signatures, and
-block rules: https://whop.com/gate-zero-d83f/
+block rules: https://whop.com/gate-zero-d83f/gate-zero-security-log-filter/

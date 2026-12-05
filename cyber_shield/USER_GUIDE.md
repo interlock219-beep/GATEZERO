@@ -1,6 +1,6 @@
 # GateZero Lite (Free Edition) — Cyber Shield One-Click Guide
 
-**GateZero Lite (Free Edition):** scans the first 5,000 lines of any .log / .jsonl / .csv file. CSV exports and block-rule generation are not included. Upgrade to GateZero Pro ($49) for unlimited scans, full signatures, and block rules: https://whop.com/gate-zero-d83f/
+**GateZero Lite (Free Edition):** scans the first 5,000 lines of any .log / .jsonl / .csv file. CSV exports and block-rule generation are not included. Upgrade to GateZero Pro ($49) for unlimited scans, full signatures, and block rules: https://whop.com/gate-zero-d83f/gate-zero-security-log-filter/
 
 This is a **local, offline-first** workspace for scanning `.log`, `.jsonl`, and
 `.csv` event files. It opens only on `127.0.0.1`; it makes no cloud, API, SIEM,
@@ -88,7 +88,7 @@ not write `alerts.csv`, `escalate.csv`, or `block_rules.txt`, and the local
 server has no routes for them.
 
 Upgrade to GateZero Pro ($49) for unlimited scans, full signatures, and block
-rules: https://whop.com/gate-zero-d83f/
+rules: https://whop.com/gate-zero-d83f/gate-zero-security-log-filter/
 
 ## 5. Safety notes
 

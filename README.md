@@ -121,7 +121,7 @@ and [`cyber_shield/MODERN_BENCHMARK.md`](cyber_shield/MODERN_BENCHMARK.md).
 
 **Get GateZero Pro ($49) for Unlimited Scans, Full Signatures & Block Rules**
 
-<https://whop.com/gate-zero-d83f/>
+<https://whop.com/gate-zero-d83f/gate-zero-security-log-filter/>
 
 Pro adds unlimited scans, the full trained signature pack, CSV exports, and
 Nginx / UFW / iptables / Cloudflare block-rule generation.
